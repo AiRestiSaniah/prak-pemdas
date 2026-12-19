@@ -1,0 +1,4 @@
+Flask>=3.0
+gpiozero>=2.0
+lgpio            # backend GPIO untuk Raspberry Pi OS Bookworm / Pi 5
+adafruit-circuitpython-dht>=4.0
